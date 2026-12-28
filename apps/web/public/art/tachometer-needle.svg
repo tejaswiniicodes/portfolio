@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+<defs><filter id="tk-red-glow" x="-25%" y="-25%" width="150%" height="150%">
+<feGaussianBlur stdDeviation="3" result="blur"></feGaussianBlur>
+<feMerge>
+<feMergeNode in="blur"></feMergeNode>
+<feMergeNode in="SourceGraphic"></feMergeNode>
+</feMerge>
+</filter></defs>
+<g id="tk-tach-needle" filter="url(#tk-red-glow)">
+<polygon points="177.2,180 179.2,40 180.8,40 182.8,180" fill="#E7222E"></polygon>
+<line x1="180" y1="176" x2="180" y2="44" stroke="#FF8A91" stroke-width="1.4" stroke-linecap="round" opacity="0.9"></line>
+</g>
+</svg>

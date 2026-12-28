@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+<defs><pattern id="tk-carbon-weave" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#0d0e11"></rect>
+<rect x="0" y="0" width="4" height="4" fill="#171a1f"></rect>
+<rect x="4" y="4" width="4" height="4" fill="#14171c"></rect>
+<rect x="0" y="4" width="4" height="2" fill="#090a0c"></rect>
+<rect x="4" y="0" width="4" height="2" fill="#1d2128" opacity="0.65"></rect>
+</pattern><linearGradient id="tk-hub-ring" x1="156" y1="154" x2="204" y2="206" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#5d646d"></stop>
+<stop offset="35%" stop-color="#191c20"></stop>
+<stop offset="70%" stop-color="#3c4249"></stop>
+<stop offset="100%" stop-color="#0c0e10"></stop>
+</linearGradient><radialGradient id="tk-hub-shadow" cx="50%" cy="54%" r="50%">
+<stop offset="55%" stop-color="#000000" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#000000" stop-opacity="0"></stop>
+</radialGradient></defs>
+<g id="tk-tach-cap">
+<circle cx="180" cy="183" r="32" fill="url(#tk-hub-shadow)"></circle>
+<circle cx="180" cy="180" r="25" fill="url(#tk-hub-ring)"></circle>
+<circle cx="180" cy="180" r="20" fill="#0d0f12" stroke="#363c43" stroke-width="1.2"></circle>
+<circle cx="180" cy="180" r="16" fill="url(#tk-carbon-weave)"></circle>
+<path d="M 167 171 A 16 16 0 0 1 193 171" stroke="#ffffff" stroke-width="1" stroke-opacity="0.22" fill="none"></path>
+</g>
+</svg>

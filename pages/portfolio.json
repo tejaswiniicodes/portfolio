@@ -1,0 +1,1171 @@
+{
+  "records": [
+    {
+      "kind": "profile",
+      "slug": "profile",
+      "data": {
+        "title": "Tejaswini Kadu",
+        "eyebrow": "Computer Science Student · Ramdeobaba University",
+        "role": "Frontend · Full-Stack · ML",
+        "location": "Nagpur, India",
+        "intro": "I’m Tejaswini, a computer science student in Nagpur building thoughtful web experiences while exploring full-stack development and machine learning.",
+        "hero": "Built with logic. Designed with feeling.",
+        "biography": "Where a clean technical solution can also feel thoughtful, intuitive, and human. I’m Tejaswini Kadu, a B.Tech Computer Science student at Ramdeobaba University, Nagpur (2025–2029), learning to pair visual clarity on the frontend with solid engineering underneath.\n\nWhat excites me most about building software is that both parts matter: the logic that makes an application reliable, and the feeling a person gets when an interface respects their attention. Starting from frontend foundations, I’m steadily expanding into backend systems, databases, cloud infrastructure, and machine learning.\n\nOutside of code, I spend time reading about psychology, reflecting on how people think and communicate, and learning personal finance, working deliberately toward an independent, meaningful career built on consistent daily effort.",
+        "interests": [
+          "Frontend craft",
+          "Full-stack engineering",
+          "AI & machine learning",
+          "Psychology",
+          "Personal finance"
+        ],
+        "sections": [
+          {
+            "title": "I’m drawn to the space where structure meets expression.",
+            "body": "Where a clean technical solution can also feel thoughtful, intuitive, and human. Alongside frontend craft and full-stack fundamentals, I’m curious about AI/ML, understanding people through psychology, and building long-term financial independence through consistent learning.",
+            "items": []
+          },
+          {
+            "title": "Personal positioning",
+            "body": "I want to build things that work beautifully—and keep becoming someone who understands why they work.",
+            "items": []
+          },
+          {
+            "title": "Four pillars of growth",
+            "body": "",
+            "items": [
+              "Creating for people — Designing and coding interfaces that feel clear, calm, and considered, where typography, spacing, and motion guide attention without noise.",
+              "Understanding systems — Moving beyond the surface to understand backend logic, data modelling, APIs, and how complete applications stay reliable end to end.",
+              "Exploring intelligence — Pursuing AI/ML Honors alongside Python data analysis and learning how data, math, and models can solve practical problems.",
+              "Growing with intention — Studying finance for long-term independence and psychology for empathy so technical growth is anchored by self-awareness."
+            ]
+          },
+          {
+            "title": "How the direction evolved",
+            "body": "",
+            "items": [
+              "Discovering visual craft on the frontend — Started with HTML, CSS, and JavaScript, learning how layout, colour, and responsive behaviour shape how people experience software.",
+              "Strengthening CS & full-stack fundamentals — Joined B.Tech CSE at Ramdeobaba University, Nagpur (2025–2029) and began pairing React and TypeScript with Java OOP, Node.js, databases, and cloud labs.",
+              "Growing toward AI & Machine Learning — Pursuing AI/ML Honors and Python data analysis while building the engineering discipline to ship thoughtful, complete products."
+            ]
+          },
+          {
+            "title": "What shapes how I think & build",
+            "body": "",
+            "items": [
+              "What makes me curious — Technology, psychology, and understanding how things work beneath the surface, both in software architectures and in how people think, decide, and feel.",
+              "What I’m learning beyond code — Personal finance, independence, and thoughtful decision-making through steady habits that support long-term growth alongside my engineering studies.",
+              "What good design means to me — Clarity, usefulness, and care for the person using it, with interfaces that respect attention and make complex tasks feel calm."
+            ]
+          },
+          {
+            "title": "Active focus & next steps",
+            "body": "",
+            "items": [
+              "Node.js & Express foundations — Practising REST endpoints and request validation through Sheryians coursework. Next, connect Express APIs to persistent SQL and NoSQL databases.",
+              "Python & data workflows — Refining CSV pipelines with Pandas, NumPy, and Matplotlib. Next, apply exploratory analysis to larger, messier real-world datasets.",
+              "Machine learning foundations — Studying core concepts through my B.Tech AI/ML Honors track. Next, build and evaluate small baseline models in Python notebooks."
+            ]
+          }
+        ],
+        "availability": "Active learner",
+        "primaryFocus": "UI Craft & React",
+        "nextFocus": "Full-Stack & AI/ML"
+      },
+      "publishedAt": "2026-12-05T07:44:59.981Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "ai-ml",
+      "data": {
+        "title": "AI / ML Foundations",
+        "summary": "Backend servers, relational and document databases, DSA, and machine learning foundations.",
+        "category": "Currently Learning",
+        "organization": "",
+        "period": "",
+        "status": "Currently learning",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 304
+      },
+      "publishedAt": "2026-12-05T07:45:00.065Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "c",
+      "data": {
+        "title": "C",
+        "summary": "Object-oriented design, structured problem-solving, and Python data workflows.",
+        "category": "Programming & Foundations",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 102
+      },
+      "publishedAt": "2026-12-05T07:45:00.039Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "css3",
+      "data": {
+        "title": "CSS3",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 1
+      },
+      "publishedAt": "2026-12-05T07:45:00.016Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "dsa",
+      "data": {
+        "title": "DSA",
+        "summary": "Backend servers, relational and document databases, DSA, and machine learning foundations.",
+        "category": "Currently Learning",
+        "organization": "",
+        "period": "",
+        "status": "Currently learning",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 303
+      },
+      "publishedAt": "2026-12-05T07:45:00.064Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "expressjs",
+      "data": {
+        "title": "Express.js",
+        "summary": "Backend servers, relational and document databases, DSA, and machine learning foundations.",
+        "category": "Currently Learning",
+        "organization": "",
+        "period": "",
+        "status": "Currently learning",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 301
+      },
+      "publishedAt": "2026-12-05T07:45:00.058Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "git",
+      "data": {
+        "title": "Git",
+        "summary": "Daily development environments, version control, and Google Cloud hands-on labs.",
+        "category": "Tools & Practical Exposure",
+        "organization": "",
+        "period": "",
+        "status": "Working familiarity",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 200
+      },
+      "publishedAt": "2026-12-05T07:45:00.044Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "github",
+      "data": {
+        "title": "GitHub",
+        "summary": "Daily development environments, version control, and Google Cloud hands-on labs.",
+        "category": "Tools & Practical Exposure",
+        "organization": "",
+        "period": "",
+        "status": "Working familiarity",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 201
+      },
+      "publishedAt": "2026-12-05T07:45:00.046Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "google-cloud-labs",
+      "data": {
+        "title": "Google Cloud Labs",
+        "summary": "Daily development environments, version control, and Google Cloud hands-on labs.",
+        "category": "Tools & Practical Exposure",
+        "organization": "",
+        "period": "",
+        "status": "Working familiarity",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 204
+      },
+      "publishedAt": "2026-12-05T07:45:00.055Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "gsap",
+      "data": {
+        "title": "GSAP",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 9
+      },
+      "publishedAt": "2026-12-05T07:45:00.031Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "html5",
+      "data": {
+        "title": "HTML5",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 0
+      },
+      "publishedAt": "2026-12-05T07:45:00.009Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "intellij-idea",
+      "data": {
+        "title": "IntelliJ IDEA",
+        "summary": "Daily development environments, version control, and Google Cloud hands-on labs.",
+        "category": "Tools & Practical Exposure",
+        "organization": "",
+        "period": "",
+        "status": "Working familiarity",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 203
+      },
+      "publishedAt": "2026-12-05T07:45:00.051Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "java",
+      "data": {
+        "title": "Java",
+        "summary": "Object-oriented design, structured problem-solving, and Python data workflows.",
+        "category": "Programming & Foundations",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 100
+      },
+      "publishedAt": "2026-12-05T07:45:00.034Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "javascript",
+      "data": {
+        "title": "JavaScript",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 2
+      },
+      "publishedAt": "2026-12-05T07:45:00.019Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "nodejs",
+      "data": {
+        "title": "Node.js",
+        "summary": "Backend servers, relational and document databases, DSA, and machine learning foundations.",
+        "category": "Currently Learning",
+        "organization": "",
+        "period": "",
+        "status": "Currently learning",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 300
+      },
+      "publishedAt": "2026-12-05T07:45:00.056Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "oop",
+      "data": {
+        "title": "Object-Oriented Programming",
+        "summary": "Object-oriented design, structured problem-solving, and Python data workflows.",
+        "category": "Programming & Foundations",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 103
+      },
+      "publishedAt": "2026-12-05T07:45:00.041Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "problem-solving",
+      "data": {
+        "title": "Problem Solving",
+        "summary": "Object-oriented design, structured problem-solving, and Python data workflows.",
+        "category": "Programming & Foundations",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 104
+      },
+      "publishedAt": "2026-12-05T07:45:00.043Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "python",
+      "data": {
+        "title": "Python",
+        "summary": "Object-oriented design, structured problem-solving, and Python data workflows.",
+        "category": "Programming & Foundations",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 101
+      },
+      "publishedAt": "2026-12-05T07:45:00.037Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "react",
+      "data": {
+        "title": "React",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 3
+      },
+      "publishedAt": "2026-12-05T07:45:00.020Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "react-router",
+      "data": {
+        "title": "React Router",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 8
+      },
+      "publishedAt": "2026-12-05T07:45:00.030Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "redux",
+      "data": {
+        "title": "Redux",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 6
+      },
+      "publishedAt": "2026-12-05T07:45:00.025Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "sql-nosql",
+      "data": {
+        "title": "SQL & NoSQL",
+        "summary": "Backend servers, relational and document databases, DSA, and machine learning foundations.",
+        "category": "Currently Learning",
+        "organization": "",
+        "period": "",
+        "status": "Currently learning",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 302
+      },
+      "publishedAt": "2026-12-05T07:45:00.061Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "tailwind-css",
+      "data": {
+        "title": "Tailwind CSS",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 5
+      },
+      "publishedAt": "2026-12-05T07:45:00.023Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "typescript",
+      "data": {
+        "title": "TypeScript",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 4
+      },
+      "publishedAt": "2026-12-05T07:45:00.022Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "vite",
+      "data": {
+        "title": "Vite",
+        "summary": "Responsive layouts, component architecture, state management, and purposeful motion.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Practised in projects",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 7
+      },
+      "publishedAt": "2026-12-05T07:45:00.027Z"
+    },
+    {
+      "kind": "skill",
+      "slug": "vscode",
+      "data": {
+        "title": "VS Code",
+        "summary": "Daily development environments, version control, and Google Cloud hands-on labs.",
+        "category": "Tools & Practical Exposure",
+        "organization": "",
+        "period": "",
+        "status": "Working familiarity",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 202
+      },
+      "publishedAt": "2026-12-05T07:45:00.049Z"
+    },
+    {
+      "kind": "project",
+      "slug": "employee-crud",
+      "data": {
+        "title": "Employee CRUD & Persistence",
+        "summary": "Academic exercises implementing full Create, Read, Update, and Delete workflows with both file-based storage and database-backed persistence layers.",
+        "category": "Java & OOP",
+        "organization": "",
+        "period": "",
+        "status": "Coursework · Persistence",
+        "result": "",
+        "location": "",
+        "tags": [
+          "Java",
+          "File I/O",
+          "SQL"
+        ],
+        "sections": [
+          {
+            "title": "Highlights",
+            "body": "",
+            "items": [
+              "Clean separation between domain models and storage handlers",
+              "File I/O and relational database persistence practice",
+              "Structured error handling for missing or malformed records"
+            ]
+          },
+          {
+            "title": "Problem & intended user",
+            "body": "Managing structured employee records reliably across sessions requires consistent validation and clean storage separation.",
+            "items": []
+          },
+          {
+            "title": "Role & contribution",
+            "body": "Coursework developer. Built Create, Read, Update, and Delete workflows with both file I/O and SQL persistence.",
+            "items": []
+          },
+          {
+            "title": "Solution & tech choices",
+            "body": "Chose repository-style separation in Java so domain entities stay independent of whether storage uses files or SQL.",
+            "items": []
+          },
+          {
+            "title": "Challenge & outcome",
+            "body": "Structured error recovery and input checks handled missing or malformed file records.",
+            "items": []
+          },
+          {
+            "title": "Next steps",
+            "body": "Add a REST API layer.",
+            "items": []
+          }
+        ],
+        "visible": true,
+        "featured": true,
+        "order": 20,
+        "screenshotIds": [],
+        "timeline": []
+      },
+      "publishedAt": "2026-12-05T07:45:00.073Z"
+    },
+    {
+      "kind": "project",
+      "slug": "expense-tracker",
+      "data": {
+        "title": "Python Expense Tracker",
+        "summary": "A structured personal expense analysis tool built to turn raw daily spending entries into clear category summaries and visual charts, with reliable input validation and exception handling.",
+        "category": "Python & Data",
+        "organization": "",
+        "period": "",
+        "status": "Independent project",
+        "result": "",
+        "location": "",
+        "tags": [
+          "Python",
+          "Pandas",
+          "NumPy",
+          "Matplotlib"
+        ],
+        "sections": [
+          {
+            "title": "Highlights",
+            "body": "",
+            "items": [
+              "CSV-based expense storage with modular file organisation",
+              "Data aggregation with Pandas and NumPy, charted via Matplotlib",
+              "Defensive input validation and structured exception handling"
+            ]
+          },
+          {
+            "title": "Problem & intended user",
+            "body": "Students and individuals tracking daily spending in raw notes struggle to spot category trends or catch malformed entries.",
+            "items": []
+          },
+          {
+            "title": "Role & contribution",
+            "body": "Sole developer. Designed the modular CLI workflow, CSV persistence layer, and Pandas and NumPy aggregation.",
+            "items": []
+          },
+          {
+            "title": "Solution & tech choices",
+            "body": "Used Python, Pandas, NumPy, and Matplotlib to keep data cleaning fast and charts reproducible without heavy database setup.",
+            "items": []
+          },
+          {
+            "title": "Challenge & outcome",
+            "body": "Malformed or missing CSV rows caused crashes. Defensive input validation and structured exception handling prevented those failures.",
+            "items": []
+          },
+          {
+            "title": "Next steps",
+            "body": "Add interactive web dashboard export.",
+            "items": []
+          }
+        ],
+        "visible": true,
+        "featured": true,
+        "order": 0,
+        "preview": "expense",
+        "screenshotIds": [],
+        "timeline": []
+      },
+      "publishedAt": "2026-12-05T07:45:00.068Z"
+    },
+    {
+      "kind": "project",
+      "slug": "interactive-ui",
+      "data": {
+        "title": "Websites & Interactive UI",
+        "summary": "Responsive websites and interactive frontend experiences built with modern HTML, CSS, JavaScript, React, TypeScript, and Tailwind CSS.",
+        "category": "Frontend",
+        "organization": "",
+        "period": "",
+        "status": "Frontend explorations",
+        "result": "",
+        "location": "",
+        "tags": [
+          "React",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "sections": [
+          {
+            "title": "Highlights",
+            "body": "",
+            "items": [
+              "Component-driven layouts with clean visual hierarchy",
+              "Responsive across mobile, tablet, and desktop viewports"
+            ]
+          },
+          {
+            "title": "Problem & intended user",
+            "body": "Translating ideas into responsive, accessible websites with clean visual hierarchy across mobile and desktop.",
+            "items": []
+          },
+          {
+            "title": "Role & contribution",
+            "body": "Frontend developer. Built component-driven layouts, responsive grids, and interactive UI states.",
+            "items": []
+          },
+          {
+            "title": "Solution & tech choices",
+            "body": "Used React, TypeScript, and Tailwind CSS for type-safe components, predictable state, and consistent design tokens.",
+            "items": []
+          },
+          {
+            "title": "Challenge & outcome",
+            "body": "Balancing rich motion with mobile usability and reduced-motion accessibility.",
+            "items": []
+          }
+        ],
+        "visible": true,
+        "featured": false,
+        "order": 30,
+        "screenshotIds": [],
+        "timeline": []
+      },
+      "publishedAt": "2026-12-05T07:45:00.077Z"
+    },
+    {
+      "kind": "project",
+      "slug": "payment-gateway",
+      "data": {
+        "title": "Multi-Gateway Payment Processing",
+        "summary": "Java coursework exploring how Factory design patterns and interface abstractions allow a single checkout flow to route across multiple simulated payment providers cleanly.",
+        "category": "Java & OOP",
+        "organization": "",
+        "period": "",
+        "status": "Coursework · Object-oriented design",
+        "result": "",
+        "location": "",
+        "tags": [
+          "Java",
+          "Factory Pattern",
+          "OOP"
+        ],
+        "sections": [
+          {
+            "title": "Highlights",
+            "body": "",
+            "items": [
+              "Factory pattern decoupling client code from concrete gateways",
+              "Polymorphic transaction handling and validation checks",
+              "Built in IntelliJ IDEA to practise extensible OOP architecture"
+            ]
+          },
+          {
+            "title": "Problem & intended user",
+            "body": "Hardcoding payment provider logic inside checkout flows makes adding new gateways brittle for developers.",
+            "items": []
+          },
+          {
+            "title": "Role & contribution",
+            "body": "Coursework developer. Implemented the common payment interface, concrete provider handlers, and Factory class.",
+            "items": []
+          },
+          {
+            "title": "Solution & tech choices",
+            "body": "Chose Java interfaces and the Factory pattern to give callers a common contract for all gateways.",
+            "items": []
+          },
+          {
+            "title": "Challenge & outcome",
+            "body": "Shared contract checks kept validation consistent and reinforced polymorphism and loose coupling.",
+            "items": []
+          },
+          {
+            "title": "Next steps",
+            "body": "Extend the coursework with unit tests and mock webhook states.",
+            "items": []
+          }
+        ],
+        "visible": true,
+        "featured": true,
+        "order": 10,
+        "screenshotIds": [],
+        "timeline": []
+      },
+      "publishedAt": "2026-12-05T07:45:00.071Z"
+    },
+    {
+      "kind": "achievement",
+      "slug": "ibm-java",
+      "data": {
+        "title": "IBM Java Developer Professional Certificate",
+        "summary": "Completed structured training in Java programming, object-oriented design patterns, exception handling, and backend fundamentals.",
+        "category": "Certification",
+        "organization": "IBM",
+        "period": "",
+        "status": "Completed certification",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 30
+      },
+      "publishedAt": "2026-12-05T07:45:00.088Z"
+    },
+    {
+      "kind": "achievement",
+      "slug": "quantum-technology-workshop",
+      "data": {
+        "title": "Foundations of Quantum Technology Workshop",
+        "summary": "Explored introductory quantum computing concepts, qubits, and emerging computational paradigms beyond classical architectures.",
+        "category": "Workshop",
+        "organization": "",
+        "period": "",
+        "status": "Workshop participation",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 60
+      },
+      "publishedAt": "2026-12-05T07:45:00.095Z"
+    },
+    {
+      "kind": "achievement",
+      "slug": "smart-india-hackathon",
+      "data": {
+        "title": "Smart India Hackathon",
+        "summary": "Collaborated in a team environment to analyse problem statements, structure user flows, and prototype practical technical solutions under time constraints.",
+        "category": "Participation",
+        "organization": "",
+        "period": "",
+        "status": "Hackathon participation",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": false,
+        "order": 50
+      },
+      "publishedAt": "2026-12-05T07:45:00.093Z"
+    },
+    {
+      "kind": "experience",
+      "slug": "ai-ml-honors",
+      "data": {
+        "title": "Honors in Artificial Intelligence & Machine Learning",
+        "summary": "Specialised academic track alongside B.Tech Computer Science, building Python data fluency and foundational ML problem-solving.",
+        "category": "Programme",
+        "organization": "Ramdeobaba University, Nagpur",
+        "period": "2025–2029",
+        "status": "Programme in progress",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 20
+      },
+      "publishedAt": "2026-12-05T07:45:00.086Z"
+    },
+    {
+      "kind": "experience",
+      "slug": "google-cloud-labs",
+      "data": {
+        "title": "Google Cloud Practical Labs",
+        "summary": "Hands-on lab exposure configuring cloud networking, load balancing, VPNs, IAM permissions, and operational monitoring and alerts.",
+        "category": "Practical labs",
+        "organization": "Google Cloud",
+        "period": "",
+        "status": "Independent hands-on learning",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 40
+      },
+      "publishedAt": "2026-12-05T07:45:00.091Z"
+    },
+    {
+      "kind": "experience",
+      "slug": "sheryians-full-stack",
+      "data": {
+        "title": "Sheryians AI-Powered Full Stack Programme",
+        "summary": "Structured cohort training covering frontend engineering, Node.js, Express.js, databases, and AI-assisted full-stack workflows.",
+        "category": "Programme",
+        "organization": "Sheryians Coding School",
+        "period": "",
+        "status": "Programme in progress",
+        "result": "",
+        "location": "",
+        "tags": [],
+        "sections": [],
+        "visible": true,
+        "featured": true,
+        "order": 10
+      },
+      "publishedAt": "2026-12-05T07:45:00.083Z"
+    },
+    {
+      "kind": "education",
+      "slug": "btech",
+      "data": {
+        "title": "B.Tech in Computer Science",
+        "summary": "Pursuing Computer Science & Engineering with Honors in Artificial Intelligence and Machine Learning.",
+        "category": "Undergraduate",
+        "organization": "Ramdeobaba University, Nagpur",
+        "period": "2025–2029",
+        "status": "Honors in AI & ML · In progress",
+        "result": "CGPA 8.36/10",
+        "location": "",
+        "tags": [],
+        "sections": [
+          {
+            "title": "Computer Science Foundations & Direction",
+            "body": "Building a disciplined undergraduate foundation in computer science systems, data structures, and software engineering while pursuing the Honors in Artificial Intelligence and Machine Learning programme.",
+            "items": []
+          },
+          {
+            "title": "Systems & Engineering Fundamentals",
+            "body": "",
+            "items": [
+              "Object-Oriented Programming",
+              "Databases",
+              "Operating Systems",
+              "Computer Networks"
+            ]
+          },
+          {
+            "title": "Labs, Assignments & Applied Practice",
+            "body": "Reinforcing classroom theory through structured programming assignments in Java and Python, relational and NoSQL database modelling exercises, and hands-on cloud networking labs.",
+            "items": []
+          },
+          {
+            "title": "Focus Tracks",
+            "body": "",
+            "items": [
+              "Frontend Development",
+              "Full-Stack Engineering",
+              "AI / ML"
+            ]
+          },
+          {
+            "title": "Academic Interests",
+            "body": "",
+            "items": [
+              "Object-Oriented Programming — Abstraction, design patterns, and modular Java code.",
+              "Databases — Relational schema design, SQL, and NoSQL data modelling.",
+              "Operating Systems — Processes, concurrency, memory, and system foundations.",
+              "Computer Networking — Protocols, routing, load balancing, and cloud VPC concepts.",
+              "AI & Machine Learning — Data analysis, predictive models, and applied ML honors."
+            ]
+          }
+        ],
+        "visible": true,
+        "featured": false,
+        "order": 0
+      },
+      "publishedAt": "2026-12-05T07:45:00.098Z"
+    },
+    {
+      "kind": "education",
+      "slug": "hsc",
+      "data": {
+        "title": "Higher Secondary Certificate",
+        "summary": "Senior secondary qualification completed prior to undergraduate studies in Computer Science & Engineering.",
+        "category": "Class XII · Senior secondary",
+        "organization": "Major Hemant Jakate Institute of Technology",
+        "period": "2024–2025",
+        "status": "",
+        "result": "82.50%",
+        "location": "",
+        "tags": [],
+        "sections": [
+          {
+            "title": "Higher Secondary Certificate (HSC)",
+            "body": "Class XII senior secondary academic qualification.",
+            "items": []
+          },
+          {
+            "title": "Recorded score",
+            "body": "82.50% in the Higher Secondary Certificate examination.",
+            "items": []
+          }
+        ],
+        "visible": true,
+        "featured": false,
+        "order": 10
+      },
+      "publishedAt": "2026-12-05T07:45:00.102Z"
+    },
+    {
+      "kind": "education",
+      "slug": "ssc",
+      "data": {
+        "title": "Secondary School Certificate",
+        "summary": "Secondary school qualification completed as the academic foundation for higher secondary and engineering studies.",
+        "category": "Class X · Secondary school",
+        "organization": "Green City High School and Junior College",
+        "period": "2022–2023",
+        "status": "",
+        "result": "90.40%",
+        "location": "",
+        "tags": [],
+        "sections": [
+          {
+            "title": "Secondary School Certificate (SSC)",
+            "body": "Class X secondary school academic qualification.",
+            "items": []
+          },
+          {
+            "title": "Recorded score",
+            "body": "90.40% in the Secondary School Certificate examination.",
+            "items": []
+          }
+        ],
+        "visible": true,
+        "featured": false,
+        "order": 20
+      },
+      "publishedAt": "2026-12-05T07:45:00.104Z"
+    },
+    {
+      "kind": "contact",
+      "slug": "contact",
+      "data": {
+        "title": "Have a project, an opportunity, or an interesting idea?",
+        "summary": "I’d love to hear about it. Reach out directly via email or phone, or compose a message below.",
+        "email": "tejaswinii.work@gmail.com",
+        "phone": "+918329136116",
+        "location": "Nagpur, Maharashtra, India",
+        "availability": "",
+        "github": "https://github.com/tejaswiniicodes",
+        "linkedin": "https://www.linkedin.com/in/tejaswinikadu",
+        "footerSubtitle": "",
+        "footerNote": ""
+      },
+      "publishedAt": "2026-12-05T07:45:00.109Z"
+    },
+    {
+      "kind": "settings",
+      "slug": "settings",
+      "data": {
+        "metaTitle": "Tejaswini Kadu — Portfolio",
+        "metaDescription": "Computer science student in Nagpur building thoughtful web experiences while exploring full-stack development and machine learning.",
+        "accent": "blue",
+        "motion": "system",
+        "homeSections": [
+          {
+            "key": "work",
+            "visible": true
+          },
+          {
+            "key": "about",
+            "visible": true
+          },
+          {
+            "key": "toolkit",
+            "visible": true
+          },
+          {
+            "key": "learning",
+            "visible": true
+          },
+          {
+            "key": "contact",
+            "visible": true
+          }
+        ],
+        "pages": {
+          "hsc": {
+            "title": "Higher Secondary Certificate (HSC)",
+            "description": "Tejaswini Kadu’s Class XII senior secondary qualification."
+          },
+          "ssc": {
+            "title": "Secondary School Certificate (SSC)",
+            "description": "Tejaswini Kadu’s Class X secondary school qualification."
+          },
+          "play": {
+            "title": "Code & Cruise",
+            "description": "Play Code & Cruise, the nighttime bug run from Tejaswini Kadu’s portfolio."
+          },
+          "about": {
+            "title": "About",
+            "description": "The interests and values behind Tejaswini Kadu’s work in frontend design, full-stack engineering, and machine learning."
+          },
+          "btech": {
+            "title": "B.Tech in Computer Science",
+            "description": "Computer Science & Engineering studies and AI and Machine Learning Honors at Ramdeobaba University, Nagpur."
+          },
+          "skills": {
+            "title": "Skills",
+            "description": "Tejaswini Kadu’s frontend toolkit, computer science foundations, cloud practice, and current studies."
+          },
+          "contact": {
+            "title": "Contact",
+            "description": "Contact Tejaswini Kadu and explore her résumé, education, skills, and project experience."
+          },
+          "projects": {
+            "title": "Projects",
+            "description": "A collection of Python data analysis, Java object-oriented coursework, and frontend explorations by Tejaswini Kadu."
+          },
+          "education": {
+            "title": "Education",
+            "description": "Tejaswini Kadu’s academic qualifications, computer science interests, certifications, and ongoing learning."
+          },
+          "experience": {
+            "title": "Experience & Achievements",
+            "description": "Tejaswini Kadu’s certifications, programmes, hackathon and workshop participation, and independent cloud practice."
+          },
+          "certifications": {
+            "title": "Certifications & Learning",
+            "description": "Completed certifications, workshop participation, independent labs, and ongoing programmes in Tejaswini Kadu’s learning record."
+          }
+        }
+      },
+      "publishedAt": "2026-12-05T07:45:00.113Z"
+    },
+    {
+      "kind": "resume",
+      "slug": "resume",
+      "data": {
+        "title": "Tejaswini Kadu — Résumé",
+        "assetId": "7968801e-2816-4fa6-98a7-3f54bfa162b7"
+      },
+      "publishedAt": "2026-12-05T07:45:00.119Z"
+    }
+  ],
+  "assets": {
+    "7968801e-2816-4fa6-98a7-3f54bfa162b7": {
+      "alt": "",
+      "mime": "application/pdf"
+    }
+  }
+}
