@@ -7,8 +7,11 @@ import { idSchema, kindSchema, contentSchemas } from "@portfolio/shared";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const web = join(root, "apps/web");
 const source = join(root, "pages");
-const basePath = (process.env.PAGES_BASE_PATH ?? "/portfolio").replace(/\/$/, "");
-const origin = new URL(process.env.PAGES_ORIGIN ?? "https://tejaswiniicodes.github.io").origin;
+const isVercel = process.env.VERCEL === "1";
+const basePath = isVercel ? "" : (process.env.PAGES_BASE_PATH ?? "/portfolio").replace(/\/$/, "");
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+if (isVercel && !vercelHost) throw new Error("Enable Vercel system variables to generate the public site URLs.");
+const origin = new URL(isVercel ? "https://" + vercelHost : process.env.PAGES_ORIGIN ?? "https://tejaswiniicodes.github.io").origin;
 
 // The server project also contains dynamic, authenticated routes. Build a separate
 // Next.js project with only the public route group and its existing components.

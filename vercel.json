@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci --workspace @portfolio/web --workspace @portfolio/shared --include-workspace-root",
+  "buildCommand": "npm run build",
+  "outputDirectory": "out",
+  "trailingSlash": true
+}
